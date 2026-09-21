@@ -1,0 +1,5 @@
+date,category,activity,hours,role,evidence
+2026-09-07,项目研发,开源仓库搭建与需求梳理,4,维护者,git log / README.md
+2026-09-14,项目研发,核心统计模块开发与单元测试,4,维护者,tests/test_core.py
+2026-09-21,技术运维,命令行工具与文档完善,4,维护者,README.md
+2026-09-28,开源社区,Issue 处理与代码评审,4,维护者,GitHub Issues
